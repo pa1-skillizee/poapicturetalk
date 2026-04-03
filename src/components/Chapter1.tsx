@@ -17,7 +17,7 @@ export default function Chapter1({ onBack }: { onBack: () => void }) {
   ];
 
   const isAllAnswered = Object.keys(answers).length === questions.length;
-  const imageUrl = "https://login.skillizee.io/s/articles/69ccef44a6a9660646ca7120/images/image-20260401154123-1.png";
+  const imageUrl = "/Kids.png";
 
   return (
     <div className="absolute inset-0 z-50 bg-[#e0f2fe] flex flex-col p-8 overflow-y-auto">
